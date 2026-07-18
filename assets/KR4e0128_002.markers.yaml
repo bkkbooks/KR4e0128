@@ -3485,10 +3485,12 @@ markers:
       ', id: KR4e0128_krp_002-bkkkrnewl765}
   - {type: line-break, offset: 13657, content: '', id: KR4e0128_WYG_002-43b01}
   - {type: punctuation, offset: 13666, content: (, id: KR4e0128_krp_002-bkkpn1}
+  - {type: voice, offset: 13666, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 13667, content: /, id: KR4e0128_krp_002-bkkpn2}
   - {type: punctuation, offset: 13667, content: ), id: KR4e0128_krp_002-bkkpn3}
   - {type: indent, offset: 13667, content: 　, id: KR4e0128_krp_002-bkkind28}
   - {type: punctuation, offset: 13668, content: (, id: KR4e0128_krp_002-bkkpn4}
+  - {type: voice, offset: 13668, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 13669, content: /, id: KR4e0128_krp_002-bkkpn5}
   - {type: punctuation, offset: 13669, content: ), id: KR4e0128_krp_002-bkkpn6}
   - {type: substitution, offset: 13674, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
@@ -3512,6 +3514,7 @@ markers:
   - {type: line-break, offset: 13740, content: '', id: KR4e0128_WYG_002-43b05}
   - {type: substitution, offset: 13744, original: 蹟, replacement: 迹, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16988}}
   - {type: punctuation, offset: 13745, content: (, id: KR4e0128_krp_002-bkkpn7}
+  - {type: voice, offset: 13745, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 13746, content: /, id: KR4e0128_krp_002-bkkpn8}
   - {type: punctuation, offset: 13746, content: ), id: KR4e0128_krp_002-bkkpn9}
   - {type: 'kr:newline', offset: 13761, content: '
@@ -5364,4 +5367,4 @@ markers:
 
       ', id: KR4e0128_krp_002-bkkkrnewl1169}
   back: []
-hash: sha256:7892f5411664c988e9935912d517beca7cf63c0e292402dbd4e9661a361e26a7
+hash: sha256:7491747c5e8015d5df0f51c491d0579df3e33c8efcc43e0115e720c02bd24abe
